@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Support Ticket Management System
 
 A learning-focused full-stack application using Streamlit, FastAPI, Pydantic, SQLAlchemy and SQLite. Streamlit communicates with FastAPI over HTTP; only the backend accesses the database.
@@ -104,3 +105,7 @@ Tests override the FastAPI database dependency with an isolated in-memory databa
 ## Production considerations
 
 This is a local learning/portfolio application, not a production-hardened service. Before production use, add authentication and authorization, CSRF/security considerations for deployment, database migrations (for example Alembic), structured logging, pagination, rate limiting, backups, secrets management, stronger integration/UI tests and deployment-specific configuration. SQLite is suitable for a small local application; a concurrent multi-user production workload may call for PostgreSQL.
+=======
+# customer-support-manager
+Support Ticket Management System using FastAPI, Streamlit and SQLite
+>>>>>>> 49743aee518aaeb0f815f8d61d03d64d5b0cade8
